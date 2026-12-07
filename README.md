@@ -6,10 +6,9 @@
 
 ## About me
 
-Backend Software Engineer with **5+ years of experience** designing and building scalable backend systems, distributed architectures and business-critical applications. My core stack includes **Java, Spring Boot, Vert.x, Solidity and Temporal**, with experience across cloud platforms and event-driven architectures.
+Backend Software Engineer with **5+ years of experience** designing and building scalable backend systems. My core stack includes **Java, Spring Boot, Vert.x, Solidity and Temporal**, with experience across cloud platforms and event-driven architectures.
 
 I'm **technology-agnostic** and believe in choosing the right tools and architectural approaches for each problem rather than relying on a particular technology. I focus on engineering fundamentals, applying design patterns and architectural principles such as **DDD, CQRS, Hexagonal Architecture and Event-Driven Architecture**, as well as choosing between relational and NoSQL databases depending on the requirements.
-
 Throughout my career, I've worked across different industries and engineering environments:
 
 - **MasOrange:** Building the technical and commercial provisioning platform serving **13+ telecommunications brands**, including Orange, MásMóvil, Euskaltel and R, working on large-scale, distributed systems.
