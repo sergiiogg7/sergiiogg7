@@ -19,6 +19,4 @@ You can explore my **[Web3 & Blockchain portfolio](https://github.com/sergiiogg7
 - **Ethereum Infrastructure & Layer 2:** Go-ethereum (Geth), optimistic rollups, bridges, sequencers, batchers and cross-chain messaging concepts.
 - **Blockchain Integrations:** Chainlink oracles, price feeds, VRF, Java relayers and Web3 integrations.
 
-My main toolkit includes **Solidity, Foundry, OpenZeppelin, Java, Go, viem and Ethereum tooling**.
-
 **Tech stack:** Java · Spring Boot · Vert.x · Solidity · Foundry · OpenZeppelin · Kafka · Temporal · SQL · NoSQL · PostgreSQL · Docker · Kubernetes · GCP · Azure
